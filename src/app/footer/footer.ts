@@ -112,7 +112,7 @@ interface FooterList {
             <div class="border-b px-4 pt-2" [class]="item.isExpanded?'pb-0':'pb-2'">
               <a class="text-lg flex items-center justify-between">
                 {{item.title}}
-              <span class="pr-1" (click)="toggleExpanded(item)"><i class="fa-solid fa-chevron-left fa-xl" style="color: #213250;"></i></span>
+              <span class="pr-1 cursor-pointer" (click)="toggleExpanded(item)"><i class="fa-solid fa-chevron-left fa-xl" style="color: currentColor;"></i></span>
               </a>
               @if (item.isExpanded) {
                 @for (child of item.children; track child.id) {
