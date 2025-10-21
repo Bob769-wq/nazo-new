@@ -35,7 +35,7 @@ interface NavList {
             <li class="font-bold px-6 py-1 border-l border-r cursor-pointer">
               <span class="inline-block">登入</span>
             </li>
-            <li class="scursor-pointer">
+            <li class="cursor-pointer">
               <i class="fa-solid fa-magnifying-glass fa-sm" style="color:currentColor;"></i>
             </li>
           </ul>
